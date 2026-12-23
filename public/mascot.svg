@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 256" fill="none">
+<defs>
+<linearGradient id="red" x2=".25" y2="1"><stop stop-color="#ff7752"/><stop offset="1" stop-color="#ff4938"/></linearGradient>
+<linearGradient id="metal" x2=".1" y2="1"><stop stop-color="#ebf5ff"/><stop offset="1" stop-color="#9dccff"/></linearGradient>
+<path id="star" d="M0-12Q2-2 11 0Q2 2 0 12Q-2 2-11 0Q-2-2 0-12Z"/>
+</defs>
+<ellipse cx="135" cy="231" rx="111" ry="10" fill="#E7A546" opacity=".27"/>
+<g stroke="#302529" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M91 204q-24-23-7-47t83-22q44 4 55 49l9 37-117 7Z" fill="#ff503d"/>
+<path d="M187 158q24-22 32-37l19 7c-3 29-8 42-29 54" fill="#ff5b42"/>
+<g transform="rotate(13 230 103)">
+<path d="M217 143q-21-9-20-37c0-22 18-41 30-41 7 0-1 31 7 29 9-1 12-32 22-29 17 7 22 43 6 63-10 14-29 22-45 15Z" fill="url(#red)"/>
+<path d="M216 139q30 3 48-24-7 24-27 28Z" fill="#e43a32" stroke="none"/>
+<path d="M252 78q6 8 6 17" stroke="#ffb694" stroke-width="6"/>
+</g>
+<path d="m204 61-8-12m25 4-3-14m17 12 6-10" stroke-width="4"/>
+<g transform="translate(1 -9)"><path d="M117 80Q88 29 61 55M135 77q-3-49 30-55" stroke-width="4.3"/>
+<g fill="#ff5a42"><circle cx="59" cy="56" r="7"/><circle cx="166" cy="21" r="7"/></g>
+<path d="M65 107C77 61 132 53 166 68c24 11 41 39 36 70-3 22-23 37-56 42-30 5-69-3-81-23-9-13-6-32 0-50Z" fill="url(#red)"/>
+<path d="M78 105q7-16 23-22" stroke="#ffad8c" stroke-width="7"/>
+<path d="M179 77q20 20 16 47c-4 31-40 46-73 51q72 3 78-40 3-35-21-58Z" fill="#ec3d32" stroke="none"/>
+<g fill="#fffdf7" stroke-width="3.6">
+<ellipse cx="100" cy="120" rx="15" ry="19"/><ellipse cx="150" cy="111" rx="15" ry="19"/>
+</g>
+<g fill="#302529" stroke="none">
+<ellipse cx="97" cy="123" rx="8" ry="12"/><ellipse cx="146" cy="114" rx="8" ry="12"/>
+<circle cx="99" cy="118" r="3" fill="#fff"/><circle cx="148" cy="109" r="3" fill="#fff"/>
+<ellipse cx="80" cy="142" rx="10" ry="5.5" fill="#ffb295" transform="rotate(-12 80 142)"/>
+<ellipse cx="177" cy="126" rx="10" ry="5.5" fill="#ffb295" transform="rotate(-12 177 126)"/>
+</g>
+<path d="m114 137 25-5q1 16-10 18-11 2-15-13Z" fill="#35282a" stroke-width="3.5"/>
+<path d="M121 144q6-6 15-3-5 12-15 3Z" fill="#ffb695" stroke="none"/>
+</g><path d="M179 202q31-21 52 2c12 13 4 27-20 26h-65" fill="#ff5841"/>
+<path d="M164 207c-3-8 0-16 7-23 14-11 33-13 44-4 6 5-18 10-12 14 6 3 22 1 17 11-7 15-46 20-56 2Z" fill="url(#red)"/>
+<path d="M176 191q6-6 15-7" stroke="#ffb390" stroke-width="5"/>
+<path d="m55 218-23-65q-2-10 8-10h99q8 0 11 8l23 66Z" fill="url(#metal)"/>
+<path d="m45 151 18 56" stroke="white" stroke-width="5"/>
+<path d="m63 217 129 0q4 0 4 5 0 7-9 8H71q-11 0-12-9-1-4 4-4Z" fill="#88ace2"/>
+<path d="M62 218h98" stroke-width="3"/>
+<path d="m100 164-10 18h10l-1 12 13-21-10 1Z" fill="#fff" stroke-width="2.4"/>
+<use href="#star" transform="translate(35 104) scale(1.13)" fill="#ffcd30" stroke-width="3"/>
+<use href="#star" transform="translate(263 172) scale(.8)" fill="#4fc7bd" stroke-width="4"/>
+<circle cx="252" cy="204" r="3.7" fill="#ffac22" stroke="none"/>
+<circle cx="19" cy="123" r="3.7" fill="#f56b45" stroke="none"/>
+</g></svg>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#fff7e5" />
+    <title>龙虾脑 · 我的 Mac 助手</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/control.js"></script>
+  </head>
+  <body class="mobile">
+    <main class="shell">
+      <header>
+        <div class="brand"><img src="/logo.svg" alt="" />龙虾脑</div>
+        <span class="connect" id="connect">连接中</span>
+      </header>
+      <section class="hero">
+        <div>
+          <h1>今天想让<br />Mac <span>做什么？</span></h1>
+          <p>告诉小虾，我来操作。</p>
+        </div>
+        <img class="mascot" alt="举着虾钳打招呼的小虾正在操作笔记本" src="/mascot.svg" />
+      </section>
+      <div id="network" role="alert" hidden></div>
+      <form id="composer" class="composer">
+        <label class="hiddenLabel" for="prompt">任务指令</label>
+        <textarea
+          id="prompt"
+          maxlength="160"
+          rows="2"
+          enterkeyhint="send"
+          placeholder="输入指令，或直接输入会议号"
+          autocomplete="off"
+          autocorrect="off"
+          spellcheck="false"
+        ></textarea>
+        <div class="sendRow">
+          <span class="target"
+            ><svg viewBox="0 0 24 24">
+              <rect x="4" y="4" width="16" height="12" rx="2" />
+              <path d="m4 16-2 3q0 1 2 1h16q2 0 2-1l-2-3" /></svg
+            >在 Mac 上执行</span
+          >
+          <button class="primary" id="send" type="submit" disabled>
+            发送 <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
+          </button>
+        </div>
+      </form>
+      <section class="result" id="result" aria-live="polite" hidden>
+        <div class="rTop"><span id="label"></span><span id="elapsed"></span></div>
+        <h2 id="report"></h2>
+        <p id="detail"></p>
+        <ol id="steps"></ol>
+        <form id="supplement" hidden>
+          <input
+            id="meetingId"
+            aria-label="会议号"
+            inputmode="numeric"
+            placeholder="9 或 10 位会议号"
+            maxlength="15"
+            autocomplete="off"
+          /><button class="primary" id="submitCode">入会</button>
+        </form>
+        <div id="confirmMeeting" hidden>
+          <p>会议号已发给 Mac 上的腾讯会议。如有密码、预览或等候室，请看 Mac 上的提示。</p>
+          <div class="answers">
+            <button id="joined" type="button" class="primary">我已入会</button
+            ><button id="notJoined" type="button">没能入会</button>
+          </div>
+          <button id="cancelMeeting" type="button">返回首页</button>
+          <p class="note">不读取屏幕。反馈只记录结果，不会再次发起入会。</p>
+        </div>
+        <div class="resolution">
+          <button id="retry" hidden>重新执行</button><button id="dismiss">返回首页</button>
+        </div>
+      </section>
+      <section id="examples">
+        <h2>试试这些</h2>
+        <button class="example movie" id="movie" type="button">
+          <svg class="sticker" viewBox="0 0 70 66" aria-hidden="true">
+            <g
+              transform="rotate(-8 35 35)"
+              stroke="#292439"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <rect x="9" y="23" width="49" height="35" rx="6" fill="#b1a2ff" />
+              <path d="M9 30h49V20H9Z" fill="#fffdf6" />
+              <path d="M15 30l8-10h9l-8 10Zm19 0 8-10h9l-8 10Z" fill="#332c43" stroke="none" />
+              <g transform="rotate(-11 10 21)">
+                <rect x="9" y="10" width="49" height="10" rx="2" fill="#fffdf6" />
+                <path d="M13 10l7 10h10l-7-10Zm19 0 8 10h10l-7-10Z" fill="#332c43" stroke="none" />
+              </g>
+              <path d="m29 37 12 7-12 7Z" fill="#fff" />
+              <path d="m55 37 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#ffd25a" stroke-width="2" />
+            </g>
+          </svg>
+          <span><strong>播放电影预告</strong><small>帮我找一部热门电影，放预告片</small></span
+          ><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></svg>
+        </button>
+        <button class="example call" id="meeting" type="button">
+          <svg class="sticker" viewBox="0 0 70 66" aria-hidden="true">
+            <g
+              transform="rotate(7 34 36)"
+              stroke="#252739"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path fill="#4abca5" d="m44 27 14-8q5-3 5 3v26q0 5-5 2L44 42Z" />
+              <rect x="6" y="15" width="42" height="38" rx="10" fill="#76dfc9" />
+              <path stroke="#fff" stroke-width="3" fill="none" d="M12 27q0-6 7-6" />
+              <path d="M19 33v3m16-3v3m-12 3q4 5 8 0" fill="none" />
+              <path d="M49 4q2 7 8 8-7 2-8 9-2-7-9-9 7-1 9-8Z" fill="#ffce38" stroke-width="2" />
+            </g>
+          </svg>
+          <span><strong>加入腾讯会议</strong><small>输入会议号，发送后直接发起入会</small></span
+          ><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></svg>
+        </button>
+      </section>
+      <footer><span></span>本地规则识别 · 仅控制已配对的 Mac</footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>龙虾脑 · Mac 工作台</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/mac.js"></script>
+  </head>
+  <body class="desktop">
+    <main class="desk">
+      <header>
+        <div class="brand">
+          <img src="/logo.svg" alt="" />龙虾脑 <span class="divider"></span
+          ><span class="deskTitle">Mac 工作台</span>
+        </div>
+        <span class="connect" id="connected">正在连接</span>
+      </header>
+      <div class="deskGrid">
+        <aside class="panel pairing">
+          <h1>扫码连接 Mac</h1>
+          <p id="pairHint">手机和 Mac 连上同一 Wi-Fi 后，<br />用手机相机扫码。</p>
+          <div class="qrbox"><img id="qr" src="/pair.svg" alt="手机配对二维码" /></div>
+          <p class="caption" id="qrText">一次有效 · 请勿公开</p>
+          <button id="mask">隐藏配对码</button>
+          <a id="local" href="/">在 Mac 上预览手机页 ↗</a>
+        </aside>
+        <div class="monitor">
+          <div class="deskStatus" id="deskStatus">
+            <div>
+              <div id="currently">当前任务</div>
+              <h2 id="now">等你发来第一条指令</h2>
+              <p id="extra">用手机发一句话，我来操作这台 Mac。</p>
+            </div>
+            <img src="/mascot.svg" alt="" />
+          </div>
+          <div class="deskHead">
+            <h2>执行概览</h2>
+            <small>最近 200 条记录</small>
+          </div>
+          <div class="metrics">
+            <section>
+              <span>指令总数</span><strong id="total">0</strong
+              ><small id="attempts">已结束 0 次执行</small>
+            </section>
+            <section>
+              <span>播放核验成功率</span><strong id="rate">—</strong
+              ><small id="won">暂无执行数据</small>
+            </section>
+            <section>
+              <span>播放成功平均耗时</span><strong id="mean">—</strong
+              ><small>只计算核验成功的任务</small>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div class="deskHead">
+        <h2>最近记录</h2>
+        <small>不记录原文及完整会议号</small>
+      </div>
+      <div class="tableCard">
+        <table>
+          <thead>
+            <tr>
+              <th>时间</th>
+              <th>任务</th>
+              <th>状态</th>
+              <th>耗时</th>
+              <th>执行结果</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p id="empty">手机发送第一条指令后，记录会显示在这里。</p>
+      </div>
+      <div class="bottomNote" id="feedback"></div>
+      <div class="bottomNote" id="failures"></div>
+    </main>
+  </body>
+</html>
